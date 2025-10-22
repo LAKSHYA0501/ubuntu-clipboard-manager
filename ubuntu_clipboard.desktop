@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=Ubuntu Clipboard
+Comment=Smart clipboard manager for Ubuntu
+Exec=/home/vanthana/ubuntu_clipboard/venv/bin/python /home/YOUR_USERNAME/ubuntu_clipboard/gui.py
+Icon=edit-paste
+Terminal=false
+Type=Application
+Categories=Utility;GTK;
+StartupNotify=true
